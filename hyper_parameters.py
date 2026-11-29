@@ -53,12 +53,12 @@ tacotron_params = {'filter_length': 1024,  # audio parameters:
                    # optimization parameters:
                    'use_saved_learning_rate': True,
                    'batch_size': 16,  # 64 should be larger than the number of GPUs. Integer multiple of the num. of GPUs
-                   'learning_rate': 1e-4,
+                   'learning_rate': 5e-5, #1e-4,
                    'weight_decay': 1e-6,
                    'grad_clip_thresh': 1.0,
                    'mask_padding': False,
                    # experiment parameters:
-                   'epochs': 150,  # 160, 500
+                   'epochs': 200,  #150 at 1e-4
                    'iters_per_checkpoint': 255,  # 1000. How many iterations before validating
                    'seed': 1234,
                    'dynamic_loss_scaling': True,  # CHECK IT OUT!
